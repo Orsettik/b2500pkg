@@ -1,0 +1,2649 @@
+grundeinstellungen:
+  de: "Grundeinstellungen"
+  it: "Impostazioni di base"
+dashboard_heading:
+  de: "B2500 Package 2025-06-08 (neu: Zeropower Nulleinspeisung)"
+  it: "B2500 Pacchetto 2025-06-08 (nuovo: Zeropower Nessuna Immissione in Rete)"
+abfrageeinstellungen:
+  de: "Abfrageeinstellungen"
+  it: "Impostazioni di richiesta"
+konfiguration_testen:
+  de: "Konfiguration testen"
+  it: "Testa configurazione"
+b01_einstellungen:
+  de: "B01 Einstellungen"
+  it: "Impostazioni B01"
+b02_einstellungen:
+  de: "B02 Einstellungen"
+  it: "Impostazioni B02"
+b03_einstellungen:
+  de: "B03 Einstellungen"
+  it: "Impostazioni B03"
+b04_einstellungen:
+  de: "B04 Einstellungen"
+  it: "Impostazioni B04"
+b05_einstellungen:
+  de: "B05 Einstellungen"
+  it: "Impostazioni B05"
+b06_einstellungen:
+  de: "B06 Einstellungen"
+  it: "Impostazioni B06"
+b07_einstellungen:
+  de: "B07 Einstellungen"
+  it: "Impostazioni B07"
+b08_einstellungen:
+  de: "B08 Einstellungen"
+  it: "Impostazioni B08"
+b09_einstellungen:
+  de: "B09 Einstellungen"
+  it: "Impostazioni B09"
+mqtt_sensoren_neu_erstellen:
+  de: "MQTT Sensoren neu erstellen"
+  it: "Crea nuovi sensori MQTT"
+b01_discovery:
+  de: "B01_Discovery"
+  it: "B01_Discovery"
+b02_discovery:
+  de: "B02_Discovery"
+  it: "B02_Discovery"
+b10_einstellungen:
+  de: "B10 Einstellungen"
+  it: "Impostazioni B10"
+b10_discovery:
+  de: "B10_Discovery"
+  it: "B10_Discovery"
+timer_title:
+  de: "Timer"
+  it: "Timer"
+timer_einstellungen:
+  de: "Timer Einstellungen"
+  it: "Impostazioni Timer"
+entladetiefe_einstellen:
+  de: "Entladetiefe einstellen"
+  it: "Imposta profondità di scarica"
+dod_setzen:
+  de: "B2500_ DOD setzen"
+  it: "Imposta DOD B2500"
+lademodus_einstellen:
+  de: "Lademodus einstellen"
+  it: "Imposta modalità di carica"
+lademodus:
+  de: "Lademodus"
+  it: "Modalità di carica"
+spannungen_hauptspeicher:
+  de: "Spannungen Hauptspeicher"
+  it: "Tensioni accumulatore principale"
+b2500_01:
+  de: "B2500_01"
+  it: "B2500_01"
+informationen:
+  de: "Informationen"
+  it: "Informazioni"
+infos:
+  de: "Infos"
+  it: "Informazioni"
+temperatur:
+  de: "Temperatur"
+  it: "Temperatura"
+statistikdaten:
+  de: "Statistikdaten"
+  it: "Dati statistici"
+smartmeter:
+  de: "Smartmeter"
+  it: "Contatore intelligente"
+smartmeter_infos:
+  de: "Smartmeter infos (Entitäten fehlen noch !)"
+  it: "Info smartmeter (Entità ancora mancanti!)"
+neuer_abschnitt:
+  de: "Neuer Abschnitt"
+  it: "Nuova sezione"
+ueberschusseinspeisung:
+  de: "Überschusseinspeisung"
+  it: "Immissione dell'eccesso"
+zeropower_nulleinspeisung:
+  de: "ZeroPower Nulleinspeisung"
+  it: "ZeroPower Nessuna Immissione in Rete"
+nulleinspeisung:
+  de: "Nulleinspeisung"
+  it: "Nessuna Immissione in Rete"
+statistiken:
+  de: "Statistiken"
+  it: "Statistiche"
+
+# --- Voci aggiunte dal missing_translations ---
+ausgaenge_setzen:
+  de: "Ausgänge setzen"
+  it: "Imposta uscite"
+b2500_auf_selbstanpassung_stellen:
+  de: "B2500 auf Selbstanpassung stellen"
+  it: "Imposta B2500 su auto-adattamento"
+b2500_dod_setzen:
+  de: "B2500 DOD setzen"
+  it: "Imposta DOD B2500"
+b2500_leistung_setzen:
+  de: "B2500 Leistung setzen"
+  it: "Imposta potenza B2500"
+b2500_zeit_setzen:
+  de: "B2500 Zeit setzen"
+  it: "Imposta orario B2500"
+cd01_tracker_do_not_edit:
+  de: "CD01_tracker_Do_not_edit"
+  it: "CD01_tracker_Do_not_edit"
+cd01_x_mal_oefter_abfragen:
+  de: "CD01 x-mal öfter abfragen"
+  it: "CD01 interroga x volte più spesso"
+dod_max_entladetiefe:
+  de: "DOD max Entladetiefe"
+  it: "DOD profondità di scarica massima"
+dod_normalwert_lvp:
+  de: "DOD Normalwert LVP"
+  it: "DOD valore normale LVP"
+entitaet_des_leistungsmessers:
+  de: "Entität des Leistungsmessers"
+  it: "Entità del misuratore di potenza"
+erlaubte_abweichung_vom_zielwert:
+  de: "Erlaubte Abweichung vom Zielwert"
+  it: "Scostamento consentito dal valore target"
+erweitere_infos_von_cd16_abfragen:
+  de: "Erweitere Infos von CD16 abfragen"
+  it: "Richiedi informazioni estese da CD16"
+ladeleistung_fuer_akku_reservieren:
+  de: "Ladeleistung für Akku reservieren"
+  it: "Riserva potenza di carica per batteria"
+lademodus_auswaehlen:
+  de: "Lademodus auswählen"
+  it: "Seleziona modalità di carica"
+lademodus_setzen:
+  de: "Lademodus setzen"
+  it: "Imposta modalità di carica"
+leistung_bei_hardware_passthrough:
+  de: "Leistung bei Hardware-Passthrough"
+  it: "Potenza in modalità Hardware-Passthrough"
+mac_id:
+  de: "MAC/ID"
+  it: "MAC/ID"
+neuverteilung_erzwingen:
+  de: "Neuverteilung erzwingen"
+  it: "Forza ridistribuzione"
+pause_nach_durchlauf:
+  de: "Pause nach Durchlauf"
+  it: "Pausa dopo ciclo"
+pause_zw_2_speichern:
+  de: "Pause zw. 2 Speichern"
+  it: "Pausa tra 2 accumuli"
+sende_restart_befehl:
+  de: "Sende Restart Befehl"
+  it: "Invia comando di riavvio"
+smartmeter_auswaehlen:
+  de: "Smartmeter auswählen"
+  it: "Seleziona contatore intelligente"
+smartmeter_setzen:
+  de: "Smartmeter setzen"
+  it: "Imposta contatore intelligente"
+spannung_normalgrenze_lvp:
+  de: "Spannung Normalgrenze LVP"
+  it: "Tensione limite normale LVP"
+spannung_untergrenze_lvp:
+  de: "Spannung Untergrenze LVP"
+  it: "Tensione limite minimo LVP"
+speicher_oberes_limit:
+  de: "Speicher oberes Limit"
+  it: "Limite superiore accumulo"
+speicher_unteres_limit:
+  de: "Speicher unteres Limit"
+  it: "Limite inferiore accumulo"
+speicherabfrage_aus_ein:
+  de: "Speicherabfrage aus/ein"
+  it: "Interrogazione accumulo on/off"
+speicherauswahl:
+  de: "Speicherauswahl"
+  it: "Selezione accumulo"
+surplus_modus:
+  de: "Surplus Modus"
+  it: "Modalità surplus"
+surplus_modus_setzen:
+  de: "Surplus Modus setzen"
+  it: "Imposta modalità surplus"
+timer_aktiv:
+  de: "Timer aktiv"
+  it: "Timer attivo"
+timer_ausgabeleistung:
+  de: "Timer Ausgabeleistung"
+  it: "Potenza di uscita timer"
+timer_ausschaltzeit:
+  de: "Timer Ausschaltzeit"
+  it: "Orario di spegnimento timer"
+timer_auswaehlen:
+  de: "Timer auswählen"
+  it: "Seleziona timer"
+timer_ein_ausschalten:
+  de: "Timer ein/ausschalten"
+  it: "Timer on/off"
+timer_einschaltzeit:
+  de: "Timer Einschaltzeit"
+  it: "Orario di accensione timer"
+topic:
+  de: "Topic"
+  it: "Topic"
+typ:
+  de: "Typ"
+  it: "Tipo"
+v1_ausgaenge_setzen:
+  de: "V1 Ausgänge setzen"
+  it: "V1 Imposta uscite"
+verwenden:
+  de: "verwenden"
+  it: "usa"
+zeropower_variables:
+  de: "Zeropower Variables"
+  it: "Variabili Zeropower"
+zeropower_variables2:
+  de: "Zeropower Variables2"
+  it: "Variabili Zeropower 2"
+zielwert_der_regelung:
+  de: "Zielwert der Regelung"
+  it: "Valore target di regolazione"
+ueberschusseinspeisung_ab:
+  de: "Überschusseinspeisung ab"
+  it: "Immissione eccesso da"
+ueberschusseinspeisung_an_aus:
+  de: "Überschusseinspeisung an/aus"
+  it: "Immissione eccesso on/off"
+
+# --- Sensori per batterie B01-B09 e variabili Zeropower ---
+b01_output_gesamt:
+  de: "B01 Output gesamt"
+  it: "B01 Output totale"
+b01_pv_gesamt:
+  de: "B01 PV gesamt"
+  it: "B01 PV totale"
+b01_spannungsdifferenz:
+  de: "B01_Spannungsdifferenz"
+  it: "B01 Differenza di tensione"
+b01_min_spannung:
+  de: "B01_min_Spannung"
+  it: "B01 Tensione minima"
+b01_mac_id_b:
+  de: "B01 MAC/ID"
+  it: "B01 MAC/ID"
+b01_topic_b:
+  de: "B01 Topic"
+  it: "B01 Topic"
+b01_typ_b:
+  de: "B01 Tipo"
+  it: "B01 Tipo"
+b01_usa_b:
+  de: "B01 usa"
+  it: "B01 usa"
+b02_output_gesamt:
+  de: "B02 Output gesamt"
+  it: "B02 Output totale"
+b02_pv_gesamt:
+  de: "B02 PV gesamt"
+  it: "B02 PV totale"
+b02_spannungsdifferenz:
+  de: "B02_Spannungsdifferenz"
+  it: "B02 Differenza di tensione"
+b02_min_spannung:
+  de: "B02_min_Spannung"
+  it: "B02 Tensione minima"
+b02_mac_id_b:
+  de: "B02 MAC/ID"
+  it: "B02 MAC/ID"
+b02_topic_b:
+  de: "B02 Topic"
+  it: "B02 Topic"
+b02_typ_b:
+  de: "B02 Tipo"
+  it: "B02 Tipo"
+b02_usa_b:
+  de: "B02 usa"
+  it: "B02 usa"
+b03_output_gesamt:
+  de: "B03 Output gesamt"
+  it: "B03 Output totale"
+b03_pv_gesamt:
+  de: "B03 PV gesamt"
+  it: "B03 PV totale"
+b03_spannungsdifferenz:
+  de: "B03_Spannungsdifferenz"
+  it: "B03 Differenza di tensione"
+b03_min_spannung:
+  de: "B03_min_Spannung"
+  it: "B03 Tensione minima"
+b03_mac_id_b:
+  de: "B03 MAC/ID"
+  it: "B03 MAC/ID"
+b03_topic_b:
+  de: "B03 Topic"
+  it: "B03 Topic"
+b03_typ_b:
+  de: "B03 Tipo"
+  it: "B03 Tipo"
+b03_usa_b:
+  de: "B03 usa"
+  it: "B03 usa"
+b04_output_gesamt:
+  de: "B04 Output gesamt"
+  it: "B04 Output totale"
+b04_pv_gesamt:
+  de: "B04 PV gesamt"
+  it: "B04 PV totale"
+b04_spannungsdifferenz:
+  de: "B04_Spannungsdifferenz"
+  it: "B04 Differenza di tensione"
+b04_min_spannung:
+  de: "B04_min_Spannung"
+  it: "B04 Tensione minima"
+b04_mac_id_b:
+  de: "B04 MAC/ID"
+  it: "B04 MAC/ID"
+b04_topic_b:
+  de: "B04 Topic"
+  it: "B04 Topic"
+b04_typ_b:
+  de: "B04 Tipo"
+  it: "B04 Tipo"
+b04_usa_b:
+  de: "B04 usa"
+  it: "B04 usa"
+b05_output_gesamt:
+  de: "B05 Output gesamt"
+  it: "B05 Output totale"
+b05_pv_gesamt:
+  de: "B05 PV gesamt"
+  it: "B05 PV totale"
+b05_spannungsdifferenz:
+  de: "B05_Spannungsdifferenz"
+  it: "B05 Differenza di tensione"
+b05_min_spannung:
+  de: "B05_min_Spannung"
+  it: "B05 Tensione minima"
+b05_mac_id_b:
+  de: "B05 MAC/ID"
+  it: "B05 MAC/ID"
+b05_topic_b:
+  de: "B05 Topic"
+  it: "B05 Topic"
+b05_typ_b:
+  de: "B05 Tipo"
+  it: "B05 Tipo"
+b05_usa_b:
+  de: "B05 usa"
+  it: "B05 usa"
+b06_output_gesamt:
+  de: "B06 Output gesamt"
+  it: "B06 Output totale"
+b06_pv_gesamt:
+  de: "B06 PV gesamt"
+  it: "B06 PV totale"
+b06_spannungsdifferenz:
+  de: "B06_Spannungsdifferenz"
+  it: "B06 Differenza di tensione"
+b06_min_spannung:
+  de: "B06_min_Spannung"
+  it: "B06 Tensione minima"
+b06_mac_id_b:
+  de: "B06 MAC/ID"
+  it: "B06 MAC/ID"
+b06_topic_b:
+  de: "B06 Topic"
+  it: "B06 Topic"
+b06_typ_b:
+  de: "B06 Tipo"
+  it: "B06 Tipo"
+b06_usa_b:
+  de: "B06 usa"
+  it: "B06 usa"
+b07_output_gesamt:
+  de: "B07 Output gesamt"
+  it: "B07 Output totale"
+b07_pv_gesamt:
+  de: "B07 PV gesamt"
+  it: "B07 PV totale"
+b07_spannungsdifferenz:
+  de: "B07_Spannungsdifferenz"
+  it: "B07 Differenza di tensione"
+b07_min_spannung:
+  de: "B07_min_Spannung"
+  it: "B07 Tensione minima"
+b07_mac_id_b:
+  de: "B07 MAC/ID"
+  it: "B07 MAC/ID"
+b07_topic_b:
+  de: "B07 Topic"
+  it: "B07 Topic"
+b07_typ_b:
+  de: "B07 Tipo"
+  it: "B07 Tipo"
+b07_usa_b:
+  de: "B07 usa"
+  it: "B07 usa"
+b08_output_gesamt:
+  de: "B08 Output gesamt"
+  it: "B08 Output totale"
+b08_pv_gesamt:
+  de: "B08 PV gesamt"
+  it: "B08 PV totale"
+b08_spannungsdifferenz:
+  de: "B08_Spannungsdifferenz"
+  it: "B08 Differenza di tensione"
+b08_min_spannung:
+  de: "B08_min_Spannung"
+  it: "B08 Tensione minima"
+b08_mac_id_b:
+  de: "B08 MAC/ID"
+  it: "B08 MAC/ID"
+b08_topic_b:
+  de: "B08 Topic"
+  it: "B08 Topic"
+b08_typ_b:
+  de: "B08 Tipo"
+  it: "B08 Tipo"
+b08_usa_b:
+  de: "B08 usa"
+  it: "B08 usa"
+b09_output_gesamt:
+  de: "B09 Output gesamt"
+  it: "B09 Output totale"
+b09_pv_gesamt:
+  de: "B09 PV gesamt"
+  it: "B09 PV totale"
+b09_spannungsdifferenz:
+  de: "B09_Spannungsdifferenz"
+  it: "B09 Differenza di tensione"
+b09_min_spannung:
+  de: "B09_min_Spannung"
+  it: "B09 Tensione minima"
+b09_mac_id_b:
+  de: "B09 MAC/ID"
+  it: "B09 MAC/ID"
+b09_topic_b:
+  de: "B09 Topic"
+  it: "B09 Topic"
+b09_typ_b:
+  de: "B09 Tipo"
+  it: "B09 Tipo"
+b09_usa_b:
+  de: "B09 usa"
+  it: "B09 usa"
+zeropower_measure_load:
+  de: "zeropower_measure_load"
+  it: "zeropower_measure_load"
+zeropower_target_range_high:
+  de: "zeropower_target_range_high"
+  it: "zeropower_target_range_high"
+zeropower_target_range_low:
+  de: "zeropower_target_range_low"
+  it: "zeropower_target_range_low"
+
+# --- Voci dashboard (title e heading) ---
+view_grundeinstellungen:
+  de: "Grundeinstellungen"
+  it: "Impostazioni di base"
+view_timer:
+  de: "Timer"
+  it: "Timer"
+view_dod:
+  de: "DOD"
+  it: "DOD"
+view_lademodus:
+  de: "Lademodus"
+  it: "Modalità di carica"
+view_informationen:
+  de: "Informationen"
+  it: "Informazioni"
+view_zeropower:
+  de: "ZeroPower Nulleinspeisung"
+  it: "ZeroPower Nessuna Immissione in Rete"
+view_unterspannungsschutz:
+  de: "Unterspannungsschutz"
+  it: "Protezione sottotensione"
+view_ueberschuss:
+  de: "Überschusseinspeisung"
+  it: "Immissione dell'eccesso"
+view_smartmeter:
+  de: "Smartmeter"
+  it: "Contatore intelligente"
+view_restart:
+  de: "Restart"
+  it: "Riavvio"
+view_leistung:
+  de: "Leistung"
+  it: "Potenza"
+view_spannungen:
+  de: "Spannungen"
+  it: "Tensioni"
+view_info_cd16:
+  de: "Info CD16"
+  it: "Info CD16"
+view_erw1:
+  de: "Erweiterung 1"
+  it: "Espansione 1"
+view_erw2:
+  de: "Erweiterung 2"
+  it: "Espansione 2"
+heading_timer_status:
+  de: "Timer Status"
+  it: "Stato Timer"
+heading_powermeter:
+  de: "Powermeter Entität auswählen"
+  it: "Seleziona entità misuratore di potenza"
+heading_restart_cmd:
+  de: "Sende Restart Befehl an ausgewählten Speicher"
+  it: "Invia comando di riavvio all'accumulo selezionato"
+heading_statusanzeigen:
+  de: "Statusanzeigen"
+  it: "Indicatori di stato"
+heading_entladeinstellung:
+  de: "Entladeinstellung  - gilt nur für Speicherversion V1"
+  it: "Impostazione scarica - solo per versione accumulo V1"
+heading_solarerzeugung:
+  de: "Solarerzeugung"
+  it: "Produzione solare"
+heading_momentanleistung:
+  de: "Momentanleistung"
+  it: "Potenza istantanea"
+heading_automatik:
+  de: "Automatik Aus/Ein"
+  it: "Automatismo On/Off"
+heading_manuell:
+  de: "Manuell ausführen"
+  it: "Esecuzione manuale"
+heading_letzte_aenderung:
+  de: "Letzte Änderung"
+  it: "Ultima modifica"
+heading_restart_fn:
+  de: "Restart Funktion aus/einschalten"
+  it: "Attiva/disattiva funzione riavvio"
+  grundeinstellungen:
+  de: "Grundeinstellungen"
+  it: "Impostazioni di base"
+dashboard_heading:
+  de: "B2500 Package 2025-06-08 (neu: Zeropower Nulleinspeisung)"
+  it: "B2500 Pacchetto 2025-06-08 (nuovo: Zeropower Nessuna Immissione in Rete)"
+abfrageeinstellungen:
+  de: "Abfrageeinstellungen"
+  it: "Impostazioni di richiesta"
+konfiguration_testen:
+  de: "Konfiguration testen"
+  it: "Testa configurazione"
+b01_einstellungen:
+  de: "B01 Einstellungen"
+  it: "Impostazioni B01"
+b02_einstellungen:
+  de: "B02 Einstellungen"
+  it: "Impostazioni B02"
+b03_einstellungen:
+  de: "B03 Einstellungen"
+  it: "Impostazioni B03"
+b04_einstellungen:
+  de: "B04 Einstellungen"
+  it: "Impostazioni B04"
+b05_einstellungen:
+  de: "B05 Einstellungen"
+  it: "Impostazioni B05"
+b06_einstellungen:
+  de: "B06 Einstellungen"
+  it: "Impostazioni B06"
+b07_einstellungen:
+  de: "B07 Einstellungen"
+  it: "Impostazioni B07"
+b08_einstellungen:
+  de: "B08 Einstellungen"
+  it: "Impostazioni B08"
+b09_einstellungen:
+  de: "B09 Einstellungen"
+  it: "Impostazioni B09"
+mqtt_sensoren_neu_erstellen:
+  de: "MQTT Sensoren neu erstellen"
+  it: "Crea nuovi sensori MQTT"
+b01_discovery:
+  de: "B01_Discovery"
+  it: "B01_Discovery"
+b02_discovery:
+  de: "B02_Discovery"
+  it: "B02_Discovery"
+b10_einstellungen:
+  de: "B10 Einstellungen"
+  it: "Impostazioni B10"
+b10_discovery:
+  de: "B10_Discovery"
+  it: "B10_Discovery"
+timer_title:
+  de: "Timer"
+  it: "Timer"
+timer_einstellungen:
+  de: "Timer Einstellungen"
+  it: "Impostazioni Timer"
+entladetiefe_einstellen:
+  de: "Entladetiefe einstellen"
+  it: "Imposta profondità di scarica"
+dod_setzen:
+  de: "B2500_ DOD setzen"
+  it: "Imposta DOD B2500"
+lademodus_einstellen:
+  de: "Lademodus einstellen"
+  it: "Imposta modalità di carica"
+lademodus:
+  de: "Lademodus"
+  it: "Modalità di carica"
+spannungen_hauptspeicher:
+  de: "Spannungen Hauptspeicher"
+  it: "Tensioni accumulatore principale"
+b2500_01:
+  de: "B2500_01"
+  it: "B2500_01"
+informationen:
+  de: "Informationen"
+  it: "Informazioni"
+infos:
+  de: "Infos"
+  it: "Informazioni"
+temperatur:
+  de: "Temperatur"
+  it: "Temperatura"
+statistikdaten:
+  de: "Statistikdaten"
+  it: "Dati statistici"
+smartmeter:
+  de: "Smartmeter"
+  it: "Contatore intelligente"
+smartmeter_infos:
+  de: "Smartmeter infos (Entitäten fehlen noch !)"
+  it: "Info smartmeter (Entità ancora mancanti!)"
+neuer_abschnitt:
+  de: "Neuer Abschnitt"
+  it: "Nuova sezione"
+ueberschusseinspeisung:
+  de: "Überschusseinspeisung"
+  it: "Immissione dell'eccesso"
+zeropower_nulleinspeisung:
+  de: "ZeroPower Nulleinspeisung"
+  it: "ZeroPower Nessuna Immissione in Rete"
+nulleinspeisung:
+  de: "Nulleinspeisung"
+  it: "Nessuna Immissione in Rete"
+statistiken:
+  de: "Statistiken"
+  it: "Statistiche"
+
+# --- Voci aggiunte dal missing_translations ---
+ausgaenge_setzen:
+  de: "Ausgänge setzen"
+  it: "Imposta uscite"
+b2500_auf_selbstanpassung_stellen:
+  de: "B2500 auf Selbstanpassung stellen"
+  it: "Imposta B2500 su auto-adattamento"
+b2500_dod_setzen:
+  de: "B2500 DOD setzen"
+  it: "Imposta DOD B2500"
+b2500_leistung_setzen:
+  de: "B2500 Leistung setzen"
+  it: "Imposta potenza B2500"
+b2500_zeit_setzen:
+  de: "B2500 Zeit setzen"
+  it: "Imposta orario B2500"
+cd01_tracker_do_not_edit:
+  de: "CD01_tracker_Do_not_edit"
+  it: "CD01_tracker_Do_not_edit"
+cd01_x_mal_oefter_abfragen:
+  de: "CD01 x-mal öfter abfragen"
+  it: "CD01 interroga x volte più spesso"
+dod_max_entladetiefe:
+  de: "DOD max Entladetiefe"
+  it: "DOD profondità di scarica massima"
+dod_normalwert_lvp:
+  de: "DOD Normalwert LVP"
+  it: "DOD valore normale LVP"
+entitaet_des_leistungsmessers:
+  de: "Entität des Leistungsmessers"
+  it: "Entità del misuratore di potenza"
+erlaubte_abweichung_vom_zielwert:
+  de: "Erlaubte Abweichung vom Zielwert"
+  it: "Scostamento consentito dal valore target"
+erweitere_infos_von_cd16_abfragen:
+  de: "Erweitere Infos von CD16 abfragen"
+  it: "Richiedi informazioni estese da CD16"
+ladeleistung_fuer_akku_reservieren:
+  de: "Ladeleistung für Akku reservieren"
+  it: "Riserva potenza di carica per batteria"
+lademodus_auswaehlen:
+  de: "Lademodus auswählen"
+  it: "Seleziona modalità di carica"
+lademodus_setzen:
+  de: "Lademodus setzen"
+  it: "Imposta modalità di carica"
+leistung_bei_hardware_passthrough:
+  de: "Leistung bei Hardware-Passthrough"
+  it: "Potenza in modalità Hardware-Passthrough"
+mac_id:
+  de: "MAC/ID"
+  it: "MAC/ID"
+neuverteilung_erzwingen:
+  de: "Neuverteilung erzwingen"
+  it: "Forza ridistribuzione"
+pause_nach_durchlauf:
+  de: "Pause nach Durchlauf"
+  it: "Pausa dopo ciclo"
+pause_zw_2_speichern:
+  de: "Pause zw. 2 Speichern"
+  it: "Pausa tra 2 accumuli"
+sende_restart_befehl:
+  de: "Sende Restart Befehl"
+  it: "Invia comando di riavvio"
+smartmeter_auswaehlen:
+  de: "Smartmeter auswählen"
+  it: "Seleziona contatore intelligente"
+smartmeter_setzen:
+  de: "Smartmeter setzen"
+  it: "Imposta contatore intelligente"
+spannung_normalgrenze_lvp:
+  de: "Spannung Normalgrenze LVP"
+  it: "Tensione limite normale LVP"
+spannung_untergrenze_lvp:
+  de: "Spannung Untergrenze LVP"
+  it: "Tensione limite minimo LVP"
+speicher_oberes_limit:
+  de: "Speicher oberes Limit"
+  it: "Limite superiore accumulo"
+speicher_unteres_limit:
+  de: "Speicher unteres Limit"
+  it: "Limite inferiore accumulo"
+speicherabfrage_aus_ein:
+  de: "Speicherabfrage aus/ein"
+  it: "Interrogazione accumulo on/off"
+speicherauswahl:
+  de: "Speicherauswahl"
+  it: "Selezione accumulo"
+surplus_modus:
+  de: "Surplus Modus"
+  it: "Modalità surplus"
+surplus_modus_setzen:
+  de: "Surplus Modus setzen"
+  it: "Imposta modalità surplus"
+timer_aktiv:
+  de: "Timer aktiv"
+  it: "Timer attivo"
+timer_ausgabeleistung:
+  de: "Timer Ausgabeleistung"
+  it: "Potenza di uscita timer"
+timer_ausschaltzeit:
+  de: "Timer Ausschaltzeit"
+  it: "Orario di spegnimento timer"
+timer_auswaehlen:
+  de: "Timer auswählen"
+  it: "Seleziona timer"
+timer_ein_ausschalten:
+  de: "Timer ein/ausschalten"
+  it: "Timer on/off"
+timer_einschaltzeit:
+  de: "Timer Einschaltzeit"
+  it: "Orario di accensione timer"
+topic:
+  de: "Topic"
+  it: "Topic"
+typ:
+  de: "Typ"
+  it: "Tipo"
+v1_ausgaenge_setzen:
+  de: "V1 Ausgänge setzen"
+  it: "V1 Imposta uscite"
+verwenden:
+  de: "verwenden"
+  it: "usa"
+zeropower_variables:
+  de: "Zeropower Variables"
+  it: "Variabili Zeropower"
+zeropower_variables2:
+  de: "Zeropower Variables2"
+  it: "Variabili Zeropower 2"
+zielwert_der_regelung:
+  de: "Zielwert der Regelung"
+  it: "Valore target di regolazione"
+ueberschusseinspeisung_ab:
+  de: "Überschusseinspeisung ab"
+  it: "Immissione eccesso da"
+ueberschusseinspeisung_an_aus:
+  de: "Überschusseinspeisung an/aus"
+  it: "Immissione eccesso on/off"
+
+# --- Sensori per batterie B01-B09 e variabili Zeropower ---
+b01_output_gesamt:
+  de: "B01 Output gesamt"
+  it: "B01 Output totale"
+b01_pv_gesamt:
+  de: "B01 PV gesamt"
+  it: "B01 PV totale"
+b01_spannungsdifferenz:
+  de: "B01_Spannungsdifferenz"
+  it: "B01 Differenza di tensione"
+b01_min_spannung:
+  de: "B01_min_Spannung"
+  it: "B01 Tensione minima"
+b01_mac_id_b:
+  de: "B01 MAC/ID"
+  it: "B01 MAC/ID"
+b01_topic_b:
+  de: "B01 Topic"
+  it: "B01 Topic"
+b01_typ_b:
+  de: "B01 Tipo"
+  it: "B01 Tipo"
+b01_usa_b:
+  de: "B01 usa"
+  it: "B01 usa"
+b02_output_gesamt:
+  de: "B02 Output gesamt"
+  it: "B02 Output totale"
+b02_pv_gesamt:
+  de: "B02 PV gesamt"
+  it: "B02 PV totale"
+b02_spannungsdifferenz:
+  de: "B02_Spannungsdifferenz"
+  it: "B02 Differenza di tensione"
+b02_min_spannung:
+  de: "B02_min_Spannung"
+  it: "B02 Tensione minima"
+b02_mac_id_b:
+  de: "B02 MAC/ID"
+  it: "B02 MAC/ID"
+b02_topic_b:
+  de: "B02 Topic"
+  it: "B02 Topic"
+b02_typ_b:
+  de: "B02 Tipo"
+  it: "B02 Tipo"
+b02_usa_b:
+  de: "B02 usa"
+  it: "B02 usa"
+b03_output_gesamt:
+  de: "B03 Output gesamt"
+  it: "B03 Output totale"
+b03_pv_gesamt:
+  de: "B03 PV gesamt"
+  it: "B03 PV totale"
+b03_spannungsdifferenz:
+  de: "B03_Spannungsdifferenz"
+  it: "B03 Differenza di tensione"
+b03_min_spannung:
+  de: "B03_min_Spannung"
+  it: "B03 Tensione minima"
+b03_mac_id_b:
+  de: "B03 MAC/ID"
+  it: "B03 MAC/ID"
+b03_topic_b:
+  de: "B03 Topic"
+  it: "B03 Topic"
+b03_typ_b:
+  de: "B03 Tipo"
+  it: "B03 Tipo"
+b03_usa_b:
+  de: "B03 usa"
+  it: "B03 usa"
+b04_output_gesamt:
+  de: "B04 Output gesamt"
+  it: "B04 Output totale"
+b04_pv_gesamt:
+  de: "B04 PV gesamt"
+  it: "B04 PV totale"
+b04_spannungsdifferenz:
+  de: "B04_Spannungsdifferenz"
+  it: "B04 Differenza di tensione"
+b04_min_spannung:
+  de: "B04_min_Spannung"
+  it: "B04 Tensione minima"
+b04_mac_id_b:
+  de: "B04 MAC/ID"
+  it: "B04 MAC/ID"
+b04_topic_b:
+  de: "B04 Topic"
+  it: "B04 Topic"
+b04_typ_b:
+  de: "B04 Tipo"
+  it: "B04 Tipo"
+b04_usa_b:
+  de: "B04 usa"
+  it: "B04 usa"
+b05_output_gesamt:
+  de: "B05 Output gesamt"
+  it: "B05 Output totale"
+b05_pv_gesamt:
+  de: "B05 PV gesamt"
+  it: "B05 PV totale"
+b05_spannungsdifferenz:
+  de: "B05_Spannungsdifferenz"
+  it: "B05 Differenza di tensione"
+b05_min_spannung:
+  de: "B05_min_Spannung"
+  it: "B05 Tensione minima"
+b05_mac_id_b:
+  de: "B05 MAC/ID"
+  it: "B05 MAC/ID"
+b05_topic_b:
+  de: "B05 Topic"
+  it: "B05 Topic"
+b05_typ_b:
+  de: "B05 Tipo"
+  it: "B05 Tipo"
+b05_usa_b:
+  de: "B05 usa"
+  it: "B05 usa"
+b06_output_gesamt:
+  de: "B06 Output gesamt"
+  it: "B06 Output totale"
+b06_pv_gesamt:
+  de: "B06 PV gesamt"
+  it: "B06 PV totale"
+b06_spannungsdifferenz:
+  de: "B06_Spannungsdifferenz"
+  it: "B06 Differenza di tensione"
+b06_min_spannung:
+  de: "B06_min_Spannung"
+  it: "B06 Tensione minima"
+b06_mac_id_b:
+  de: "B06 MAC/ID"
+  it: "B06 MAC/ID"
+b06_topic_b:
+  de: "B06 Topic"
+  it: "B06 Topic"
+b06_typ_b:
+  de: "B06 Tipo"
+  it: "B06 Tipo"
+b06_usa_b:
+  de: "B06 usa"
+  it: "B06 usa"
+b07_output_gesamt:
+  de: "B07 Output gesamt"
+  it: "B07 Output totale"
+b07_pv_gesamt:
+  de: "B07 PV gesamt"
+  it: "B07 PV totale"
+b07_spannungsdifferenz:
+  de: "B07_Spannungsdifferenz"
+  it: "B07 Differenza di tensione"
+b07_min_spannung:
+  de: "B07_min_Spannung"
+  it: "B07 Tensione minima"
+b07_mac_id_b:
+  de: "B07 MAC/ID"
+  it: "B07 MAC/ID"
+b07_topic_b:
+  de: "B07 Topic"
+  it: "B07 Topic"
+b07_typ_b:
+  de: "B07 Tipo"
+  it: "B07 Tipo"
+b07_usa_b:
+  de: "B07 usa"
+  it: "B07 usa"
+b08_output_gesamt:
+  de: "B08 Output gesamt"
+  it: "B08 Output totale"
+b08_pv_gesamt:
+  de: "B08 PV gesamt"
+  it: "B08 PV totale"
+b08_spannungsdifferenz:
+  de: "B08_Spannungsdifferenz"
+  it: "B08 Differenza di tensione"
+b08_min_spannung:
+  de: "B08_min_Spannung"
+  it: "B08 Tensione minima"
+b08_mac_id_b:
+  de: "B08 MAC/ID"
+  it: "B08 MAC/ID"
+b08_topic_b:
+  de: "B08 Topic"
+  it: "B08 Topic"
+b08_typ_b:
+  de: "B08 Tipo"
+  it: "B08 Tipo"
+b08_usa_b:
+  de: "B08 usa"
+  it: "B08 usa"
+b09_output_gesamt:
+  de: "B09 Output gesamt"
+  it: "B09 Output totale"
+b09_pv_gesamt:
+  de: "B09 PV gesamt"
+  it: "B09 PV totale"
+b09_spannungsdifferenz:
+  de: "B09_Spannungsdifferenz"
+  it: "B09 Differenza di tensione"
+b09_min_spannung:
+  de: "B09_min_Spannung"
+  it: "B09 Tensione minima"
+b09_mac_id_b:
+  de: "B09 MAC/ID"
+  it: "B09 MAC/ID"
+b09_topic_b:
+  de: "B09 Topic"
+  it: "B09 Topic"
+b09_typ_b:
+  de: "B09 Tipo"
+  it: "B09 Tipo"
+b09_usa_b:
+  de: "B09 usa"
+  it: "B09 usa"
+zeropower_measure_load:
+  de: "zeropower_measure_load"
+  it: "zeropower_measure_load"
+zeropower_target_range_high:
+  de: "zeropower_target_range_high"
+  it: "zeropower_target_range_high"
+zeropower_target_range_low:
+  de: "zeropower_target_range_low"
+  it: "zeropower_target_range_low"
+
+# --- Voci dashboard (title e heading) ---
+view_grundeinstellungen:
+  de: "Grundeinstellungen"
+  it: "Impostazioni di base"
+view_timer:
+  de: "Timer"
+  it: "Timer"
+view_dod:
+  de: "DOD"
+  it: "DOD"
+view_lademodus:
+  de: "Lademodus"
+  it: "Modalità di carica"
+view_informationen:
+  de: "Informationen"
+  it: "Informazioni"
+view_zeropower:
+  de: "ZeroPower Nulleinspeisung"
+  it: "ZeroPower Nessuna Immissione in Rete"
+view_unterspannungsschutz:
+  de: "Unterspannungsschutz"
+  it: "Protezione sottotensione"
+view_ueberschuss:
+  de: "Überschusseinspeisung"
+  it: "Immissione dell'eccesso"
+view_smartmeter:
+  de: "Smartmeter"
+  it: "Contatore intelligente"
+view_restart:
+  de: "Restart"
+  it: "Riavvio"
+view_leistung:
+  de: "Leistung"
+  it: "Potenza"
+view_spannungen:
+  de: "Spannungen"
+  it: "Tensioni"
+view_info_cd16:
+  de: "Info CD16"
+  it: "Info CD16"
+view_erw1:
+  de: "Erweiterung 1"
+  it: "Espansione 1"
+view_erw2:
+  de: "Erweiterung 2"
+  it: "Espansione 2"
+heading_timer_status:
+  de: "Timer Status"
+  it: "Stato Timer"
+heading_powermeter:
+  de: "Powermeter Entität auswählen"
+  it: "Seleziona entità misuratore di potenza"
+heading_restart_cmd:
+  de: "Sende Restart Befehl an ausgewählten Speicher"
+  it: "Invia comando di riavvio all'accumulo selezionato"
+heading_statusanzeigen:
+  de: "Statusanzeigen"
+  it: "Indicatori di stato"
+heading_entladeinstellung:
+  de: "Entladeinstellung  - gilt nur für Speicherversion V1"
+  it: "Impostazione scarica - solo per versione accumulo V1"
+heading_solarerzeugung:
+  de: "Solarerzeugung"
+  it: "Produzione solare"
+heading_momentanleistung:
+  de: "Momentanleistung"
+  it: "Potenza istantanea"
+heading_automatik:
+  de: "Automatik Aus/Ein"
+  it: "Automatismo On/Off"
+heading_manuell:
+  de: "Manuell ausführen"
+  it: "Esecuzione manuale"
+heading_letzte_aenderung:
+  de: "Letzte Änderung"
+  it: "Ultima modifica"
+heading_restart_fn:
+  de: "Restart Funktion aus/einschalten"
+  it: "Attiva/disattiva funzione riavvio"
+
+# --- Nuove voci da missing_translations ---
+akku_current:
+  de: "Akku Current"
+  it: "Corrente batteria"
+akku_power:
+  de: "Akku Power"
+  it: "Potenza batteria"
+akku_voltage:
+  de: "Akku Voltage"
+  it: "Tensione batteria"
+am:
+  de: "AM"
+  it: "AM"
+batterie_soc:
+  de: "Batterie SOC"
+  it: "SOC batteria"
+bn:
+  de: "BN"
+  it: "BN"
+chip_version:
+  de: "Chip Version"
+  it: "Versione chip"
+cj_scene:
+  de: "CJ Scene"
+  it: "Scenario CJ"
+ct_sensor_verbunden:
+  de: "CT Sensor verbunden"
+  it: "Sensore CT collegato"
+ctch_kanal:
+  de: "CTCH Kanal"
+  it: "Canale CTCH"
+dod_entnehmbare_kapazitaet:
+  de: "DOD Entnehmbare Kapazität in %"
+  it: "DOD Capacità prelevabile in %"
+dod_erreicht:
+  de: "DOD erreicht"
+  it: "DOD raggiunto"
+e1_verbunden:
+  de: "E1 verbunden"
+  it: "E1 collegato"
+e2_verbunden:
+  de: "E2 verbunden"
+  it: "E2 collegato"
+einstellungen:
+  de: "Einstellungen"
+  it: "Impostazioni"
+entladeeinstellung:
+  de: "Entladeeinstellung"
+  it: "Impostazione scarica"
+entlademodus_timer:
+  de: "Entlademodus Timer/Selbstanpassung"
+  it: "Modalità scarica Timer/Auto-adattamento"
+entladen:
+  de: "Entladen"
+  it: "Scarica"
+entladeschwelle:
+  de: "Entladeschwelle"
+  it: "Soglia di scarica"
+fktc:
+  de: "FKTC"
+  it: "FKTC"
+geraete_id:
+  de: "Geräte ID"
+  it: "ID dispositivo"
+geraetesubversion:
+  de: "Gerätesubversion"
+  it: "Sottoversione dispositivo"
+geraeteversion:
+  de: "Geräteversion"
+  it: "Versione dispositivo"
+gesamtkapazitaet:
+  de: "Gesamtkapazität"
+  it: "Capacità totale"
+it_taegliche_leistung:
+  de: "IT Tägliche abgegebene Leistung"
+  it: "IT Energia giornaliera erogata"
+ladeeinstellung:
+  de: "Ladeeinstellung"
+  it: "Impostazione carica"
+laden:
+  de: "Laden"
+  it: "Carica"
+ladezustand_erw1:
+  de: "Ladezustand Erweiterung1"
+  it: "Stato di carica Espansione1"
+ladezustand_erw2:
+  de: "Ladezustand Erweiterung2"
+  it: "Stato di carica Espansione2"
+ladezustand_haupt:
+  de: "Ladezustand Hauptspeicher"
+  it: "Stato di carica accumulatore principale"
+leistungsmessung_p1:
+  de: "Leistungsmessung Phase1"
+  it: "Misura potenza Fase1"
+leistungsmessung_p2:
+  de: "Leistungsmessung Phase2"
+  it: "Misura potenza Fase2"
+leistungsmessung_p3:
+  de: "Leistungsmessung Phase3"
+  it: "Misura potenza Fase3"
+lmf:
+  de: "LMF Gerätebeschränkung"
+  it: "LMF Limitazione dispositivo"
+lmi:
+  de: "LMI Nennaufnahmeleistung"
+  it: "LMI Potenza nominale assorbita"
+lmo:
+  de: "LMO Nennausgangsleistung"
+  it: "LMO Potenza nominale erogata"
+m3:
+  de: "M3"
+  it: "M3"
+output1_current:
+  de: "Output1 Current"
+  it: "Output1 Corrente"
+output1_leistung:
+  de: "Output1 Leistung"
+  it: "Output1 Potenza"
+output1_voltage:
+  de: "Output1 Voltage"
+  it: "Output1 Tensione"
+output2_current:
+  de: "Output2 Current"
+  it: "Output2 Corrente"
+output2_leistung:
+  de: "Output2 Leistung"
+  it: "Output2 Potenza"
+output2_voltage:
+  de: "Output2 Voltage"
+  it: "Output2 Tensione"
+output_gesamt:
+  de: "Output gesamt"
+  it: "Output totale"
+output_status_1:
+  de: "Output Status 1"
+  it: "Stato Output 1"
+output_status_2:
+  de: "Output Status 2"
+  it: "Stato Output 2"
+pv1_input_current:
+  de: "PV1 Input Current"
+  it: "PV1 Corrente ingresso"
+pv1_input_voltage:
+  de: "PV1 Input Voltage"
+  it: "PV1 Tensione ingresso"
+pv1_leistung:
+  de: "PV1 Leistung"
+  it: "PV1 Potenza"
+pv2_input_current:
+  de: "PV2 Input Current"
+  it: "PV2 Corrente ingresso"
+pv2_input_voltage:
+  de: "PV2 Input Voltage"
+  it: "PV2 Tensione ingresso"
+pv2_leistung:
+  de: "PV2 Leistung"
+  it: "PV2 Potenza"
+pv_gesamt:
+  de: "PV gesamt"
+  it: "PV totale"
+sm:
+  de: "SM"
+  it: "SM"
+smartmeter_typ:
+  de: "Smartmeter Typ"
+  it: "Tipo contatore intelligente"
+solar1_input_status:
+  de: "Solar1 Input Status"
+  it: "Stato ingresso Solare1"
+solar2_input_status:
+  de: "Solar2 Input Status"
+  it: "Stato ingresso Solare2"
+sp:
+  de: "SP"
+  it: "SP"
+st:
+  de: "ST"
+  it: "ST"
+status_ct:
+  de: "Status CT"
+  it: "Stato CT"
+temperatur_high:
+  de: "Temperatur high"
+  it: "Temperatura alta"
+temperatur_low:
+  de: "Temperatur low"
+  it: "Temperatura bassa"
+temperaturalarm_ent:
+  de: "Temperaturalarm (Entladen)"
+  it: "Allarme temperatura (scarica)"
+temperaturalarm_lad:
+  de: "Temperaturalarm (Laden)"
+  it: "Allarme temperatura (carica)"
+unterspannung:
+  de: "Unterspannung"
+  it: "Sottotensione"
+uv:
+  de: "UV"
+  it: "UV"
+wifi_signal:
+  de: "Wifi Signal"
+  it: "Segnale WiFi"
+taegliche_batterieentladung:
+  de: "Tägliche Batterieentladung"
+  it: "Scarica giornaliera batteria"
+taegliche_batterieladung:
+  de: "Tägliche Battterieladung"
+  it: "Carica giornaliera batteria"
+taegliche_pv_erzeugung:
+  de: "Tägliche PV Erzeugung"
+  it: "Produzione PV giornaliera"
+zelle01:
+  de: "Zelle01"
+  it: "Cella01"
+zelle02:
+  de: "Zelle02"
+  it: "Cella02"
+zelle03:
+  de: "Zelle03"
+  it: "Cella03"
+zelle04:
+  de: "Zelle04"
+  it: "Cella04"
+zelle05:
+  de: "Zelle05"
+  it: "Cella05"
+zelle06:
+  de: "Zelle06"
+  it: "Cella06"
+zelle07:
+  de: "Zelle07"
+  it: "Cella07"
+zelle08:
+  de: "Zelle08"
+  it: "Cella08"
+zelle09:
+  de: "Zelle09"
+  it: "Cella09"
+zelle10:
+  de: "Zelle10"
+  it: "Cella10"
+zelle11:
+  de: "Zelle11"
+  it: "Cella11"
+zelle12:
+  de: "Zelle12"
+  it: "Cella12"
+zelle13:
+  de: "Zelle13"
+  it: "Cella13"
+zelle14:
+  de: "Zelle14"
+  it: "Cella14"
+zelle15:
+  de: "Zelle15"
+  it: "Cella15"
+zelle16:
+  de: "Zelle16"
+  it: "Cella16"
+b2500_01_timer_1_bis_5:
+  de: "B2500_01 Timer 1 bis 5"
+  it: "B2500_01 Timer 1 a 5"
+b2500_02_timer_1_bis_5:
+  de: "B2500_02 Timer 1 bis 5"
+  it: "B2500_02 Timer 1 a 5"
+b2500_03_timer_1_bis_5:
+  de: "B2500_03 Timer 1 bis 5"
+  it: "B2500_03 Timer 1 a 5"
+b2500_04_timer_1_bis_5:
+  de: "B2500_04 Timer 1 bis 5"
+  it: "B2500_04 Timer 1 a 5"
+b2500_05_timer_1_bis_5:
+  de: "B2500_05 Timer 1 bis 5"
+  it: "B2500_05 Timer 1 a 5"
+b2500_06_timer_1_bis_5:
+  de: "B2500_06 Timer 1 bis 5"
+  it: "B2500_06 Timer 1 a 5"
+b2500_07_timer_1_bis_5:
+  de: "B2500_07 Timer 1 bis 5"
+  it: "B2500_07 Timer 1 a 5"
+b2500_08_timer_1_bis_5:
+  de: "B2500_08 Timer 1 bis 5"
+  it: "B2500_08 Timer 1 a 5"
+b2500_09_timer_1_bis_5:
+  de: "B2500_09 Timer 1 bis 5"
+  it: "B2500_09 Timer 1 a 5"
+b01:
+  de: "B01"
+  it: "B01"
+b01_e1:
+  de: "B01_E1"
+  it: "B01_E1"
+b01_e2:
+  de: "B01_E2"
+  it: "B01_E2"
+b02:
+  de: "B02"
+  it: "B02"
+b02_e1:
+  de: "B02_E1"
+  it: "B02_E1"
+b02_e2:
+  de: "B02_E2"
+  it: "B02_E2"
+b03:
+  de: "B03"
+  it: "B03"
+b03_e1:
+  de: "B03_E1"
+  it: "B03_E1"
+b03_e2:
+  de: "B03_E2"
+  it: "B03_E2"
+b04:
+  de: "B04"
+  it: "B04"
+b04_e1:
+  de: "B04_E1"
+  it: "B04_E1"
+b04_e2:
+  de: "B04_E2"
+  it: "B04_E2"
+b05:
+  de: "B05"
+  it: "B05"
+b05_e1:
+  de: "B05_E1"
+  it: "B05_E1"
+b05_e2:
+  de: "B05_E2"
+  it: "B05_E2"
+b06:
+  de: "B06"
+  it: "B06"
+b06_e1:
+  de: "B06_E1"
+  it: "B06_E1"
+b06_e2:
+  de: "B06_E2"
+  it: "B06_E2"
+b07:
+  de: "B07"
+  it: "B07"
+b07_e1:
+  de: "B07_E1"
+  it: "B07_E1"
+b07_e2:
+  de: "B07_E2"
+  it: "B07_E2"
+b08:
+  de: "B08"
+  it: "B08"
+b08_e1:
+  de: "B08_E1"
+  it: "B08_E1"
+b08_e2:
+  de: "B08_E2"
+  it: "B08_E2"
+b09:
+  de: "B09"
+  it: "B09"
+b09_e1:
+  de: "B09_E1"
+  it: "B09_E1"
+b09_e2:
+  de: "B09_E2"
+  it: "B09_E2"
+b03_discovery_new:
+  de: "B03_Discovery"
+  it: "B03_Discovery"
+b04_discovery_new:
+  de: "B04_Discovery"
+  it: "B04_Discovery"
+b05_discovery_new:
+  de: "B05_Discovery"
+  it: "B05_Discovery"
+b06_discovery_new:
+  de: "B06_Discovery"
+  it: "B06_Discovery"
+b07_discovery_new:
+  de: "B07_Discovery"
+  it: "B07_Discovery"
+b08_discovery_new:
+  de: "B08_Discovery"
+  it: "B08_Discovery"
+b09_discovery_new:
+  de: "B09_Discovery"
+  it: "B09_Discovery"
+b01e1_dod_erreicht:
+  de: "B01E1 DOD erreicht"
+  it: "B01E1 DOD raggiunto"
+b01e1_entladen:
+  de: "B01E1 Entladen"
+  it: "B01E1 Scarica"
+b01e1_laden:
+  de: "B01E1 Laden"
+  it: "B01E1 Carica"
+b01e1_unterspannung:
+  de: "B01E1 Unterspannung"
+  it: "B01E1 Sottotensione"
+b01e1_zelle01:
+  de: "B01E1 Zelle01"
+  it: "B01E1 Cella01"
+b01e1_zelle02:
+  de: "B01E1 Zelle02"
+  it: "B01E1 Cella02"
+b01e1_zelle03:
+  de: "B01E1 Zelle03"
+  it: "B01E1 Cella03"
+b01e1_zelle04:
+  de: "B01E1 Zelle04"
+  it: "B01E1 Cella04"
+b01e1_zelle05:
+  de: "B01E1 Zelle05"
+  it: "B01E1 Cella05"
+b01e1_zelle06:
+  de: "B01E1 Zelle06"
+  it: "B01E1 Cella06"
+b01e1_zelle07:
+  de: "B01E1 Zelle07"
+  it: "B01E1 Cella07"
+b01e1_zelle08:
+  de: "B01E1 Zelle08"
+  it: "B01E1 Cella08"
+b01e1_zelle09:
+  de: "B01E1 Zelle09"
+  it: "B01E1 Cella09"
+b01e1_zelle10:
+  de: "B01E1 Zelle10"
+  it: "B01E1 Cella10"
+b01e1_zelle11:
+  de: "B01E1 Zelle11"
+  it: "B01E1 Cella11"
+b01e1_zelle12:
+  de: "B01E1 Zelle12"
+  it: "B01E1 Cella12"
+b01e1_zelle13:
+  de: "B01E1 Zelle13"
+  it: "B01E1 Cella13"
+b01e1_zelle14:
+  de: "B01E1 Zelle14"
+  it: "B01E1 Cella14"
+b01e1_zelle15:
+  de: "B01E1 Zelle15"
+  it: "B01E1 Cella15"
+b01e1_zelle16:
+  de: "B01E1 Zelle16"
+  it: "B01E1 Cella16"
+b01e2_dod_erreicht:
+  de: "B01E2 DOD erreicht"
+  it: "B01E2 DOD raggiunto"
+b01e2_entladen:
+  de: "B01E2 Entladen"
+  it: "B01E2 Scarica"
+b01e2_laden:
+  de: "B01E2 Laden"
+  it: "B01E2 Carica"
+b01e2_unterspannung:
+  de: "B01E2 Unterspannung"
+  it: "B01E2 Sottotensione"
+b01e2_zelle01:
+  de: "B01E2 Zelle01"
+  it: "B01E2 Cella01"
+b01e2_zelle02:
+  de: "B01E2 Zelle02"
+  it: "B01E2 Cella02"
+b01e2_zelle03:
+  de: "B01E2 Zelle03"
+  it: "B01E2 Cella03"
+b01e2_zelle04:
+  de: "B01E2 Zelle04"
+  it: "B01E2 Cella04"
+b01e2_zelle05:
+  de: "B01E2 Zelle05"
+  it: "B01E2 Cella05"
+b01e2_zelle06:
+  de: "B01E2 Zelle06"
+  it: "B01E2 Cella06"
+b01e2_zelle07:
+  de: "B01E2 Zelle07"
+  it: "B01E2 Cella07"
+b01e2_zelle08:
+  de: "B01E2 Zelle08"
+  it: "B01E2 Cella08"
+b01e2_zelle09:
+  de: "B01E2 Zelle09"
+  it: "B01E2 Cella09"
+b01e2_zelle10:
+  de: "B01E2 Zelle10"
+  it: "B01E2 Cella10"
+b01e2_zelle11:
+  de: "B01E2 Zelle11"
+  it: "B01E2 Cella11"
+b01e2_zelle12:
+  de: "B01E2 Zelle12"
+  it: "B01E2 Cella12"
+b01e2_zelle13:
+  de: "B01E2 Zelle13"
+  it: "B01E2 Cella13"
+b01e2_zelle14:
+  de: "B01E2 Zelle14"
+  it: "B01E2 Cella14"
+b01e2_zelle15:
+  de: "B01E2 Zelle15"
+  it: "B01E2 Cella15"
+b01e2_zelle16:
+  de: "B01E2 Zelle16"
+  it: "B01E2 Cella16"
+b02e1_dod_erreicht:
+  de: "B02E1 DOD erreicht"
+  it: "B02E1 DOD raggiunto"
+b02e1_entladen:
+  de: "B02E1 Entladen"
+  it: "B02E1 Scarica"
+b02e1_laden:
+  de: "B02E1 Laden"
+  it: "B02E1 Carica"
+b02e1_unterspannung:
+  de: "B02E1 Unterspannung"
+  it: "B02E1 Sottotensione"
+b02e1_zelle01:
+  de: "B02E1 Zelle01"
+  it: "B02E1 Cella01"
+b02e1_zelle02:
+  de: "B02E1 Zelle02"
+  it: "B02E1 Cella02"
+b02e1_zelle03:
+  de: "B02E1 Zelle03"
+  it: "B02E1 Cella03"
+b02e1_zelle04:
+  de: "B02E1 Zelle04"
+  it: "B02E1 Cella04"
+b02e1_zelle05:
+  de: "B02E1 Zelle05"
+  it: "B02E1 Cella05"
+b02e1_zelle06:
+  de: "B02E1 Zelle06"
+  it: "B02E1 Cella06"
+b02e1_zelle07:
+  de: "B02E1 Zelle07"
+  it: "B02E1 Cella07"
+b02e1_zelle08:
+  de: "B02E1 Zelle08"
+  it: "B02E1 Cella08"
+b02e1_zelle09:
+  de: "B02E1 Zelle09"
+  it: "B02E1 Cella09"
+b02e1_zelle10:
+  de: "B02E1 Zelle10"
+  it: "B02E1 Cella10"
+b02e1_zelle11:
+  de: "B02E1 Zelle11"
+  it: "B02E1 Cella11"
+b02e1_zelle12:
+  de: "B02E1 Zelle12"
+  it: "B02E1 Cella12"
+b02e1_zelle13:
+  de: "B02E1 Zelle13"
+  it: "B02E1 Cella13"
+b02e1_zelle14:
+  de: "B02E1 Zelle14"
+  it: "B02E1 Cella14"
+b02e1_zelle15:
+  de: "B02E1 Zelle15"
+  it: "B02E1 Cella15"
+b02e1_zelle16:
+  de: "B02E1 Zelle16"
+  it: "B02E1 Cella16"
+b02e2_dod_erreicht:
+  de: "B02E2 DOD erreicht"
+  it: "B02E2 DOD raggiunto"
+b02e2_entladen:
+  de: "B02E2 Entladen"
+  it: "B02E2 Scarica"
+b02e2_laden:
+  de: "B02E2 Laden"
+  it: "B02E2 Carica"
+b02e2_unterspannung:
+  de: "B02E2 Unterspannung"
+  it: "B02E2 Sottotensione"
+b02e2_zelle01:
+  de: "B02E2 Zelle01"
+  it: "B02E2 Cella01"
+b02e2_zelle02:
+  de: "B02E2 Zelle02"
+  it: "B02E2 Cella02"
+b02e2_zelle03:
+  de: "B02E2 Zelle03"
+  it: "B02E2 Cella03"
+b02e2_zelle04:
+  de: "B02E2 Zelle04"
+  it: "B02E2 Cella04"
+b02e2_zelle05:
+  de: "B02E2 Zelle05"
+  it: "B02E2 Cella05"
+b02e2_zelle06:
+  de: "B02E2 Zelle06"
+  it: "B02E2 Cella06"
+b02e2_zelle07:
+  de: "B02E2 Zelle07"
+  it: "B02E2 Cella07"
+b02e2_zelle08:
+  de: "B02E2 Zelle08"
+  it: "B02E2 Cella08"
+b02e2_zelle09:
+  de: "B02E2 Zelle09"
+  it: "B02E2 Cella09"
+b02e2_zelle10:
+  de: "B02E2 Zelle10"
+  it: "B02E2 Cella10"
+b02e2_zelle11:
+  de: "B02E2 Zelle11"
+  it: "B02E2 Cella11"
+b02e2_zelle12:
+  de: "B02E2 Zelle12"
+  it: "B02E2 Cella12"
+b02e2_zelle13:
+  de: "B02E2 Zelle13"
+  it: "B02E2 Cella13"
+b02e2_zelle14:
+  de: "B02E2 Zelle14"
+  it: "B02E2 Cella14"
+b02e2_zelle15:
+  de: "B02E2 Zelle15"
+  it: "B02E2 Cella15"
+b02e2_zelle16:
+  de: "B02E2 Zelle16"
+  it: "B02E2 Cella16"
+b03e1_dod_erreicht:
+  de: "B03E1 DOD erreicht"
+  it: "B03E1 DOD raggiunto"
+b03e1_entladen:
+  de: "B03E1 Entladen"
+  it: "B03E1 Scarica"
+b03e1_laden:
+  de: "B03E1 Laden"
+  it: "B03E1 Carica"
+b03e1_unterspannung:
+  de: "B03E1 Unterspannung"
+  it: "B03E1 Sottotensione"
+b03e1_zelle01:
+  de: "B03E1 Zelle01"
+  it: "B03E1 Cella01"
+b03e1_zelle02:
+  de: "B03E1 Zelle02"
+  it: "B03E1 Cella02"
+b03e1_zelle03:
+  de: "B03E1 Zelle03"
+  it: "B03E1 Cella03"
+b03e1_zelle04:
+  de: "B03E1 Zelle04"
+  it: "B03E1 Cella04"
+b03e1_zelle05:
+  de: "B03E1 Zelle05"
+  it: "B03E1 Cella05"
+b03e1_zelle06:
+  de: "B03E1 Zelle06"
+  it: "B03E1 Cella06"
+b03e1_zelle07:
+  de: "B03E1 Zelle07"
+  it: "B03E1 Cella07"
+b03e1_zelle08:
+  de: "B03E1 Zelle08"
+  it: "B03E1 Cella08"
+b03e1_zelle09:
+  de: "B03E1 Zelle09"
+  it: "B03E1 Cella09"
+b03e1_zelle10:
+  de: "B03E1 Zelle10"
+  it: "B03E1 Cella10"
+b03e1_zelle11:
+  de: "B03E1 Zelle11"
+  it: "B03E1 Cella11"
+b03e1_zelle12:
+  de: "B03E1 Zelle12"
+  it: "B03E1 Cella12"
+b03e1_zelle13:
+  de: "B03E1 Zelle13"
+  it: "B03E1 Cella13"
+b03e1_zelle14:
+  de: "B03E1 Zelle14"
+  it: "B03E1 Cella14"
+b03e1_zelle15:
+  de: "B03E1 Zelle15"
+  it: "B03E1 Cella15"
+b03e1_zelle16:
+  de: "B03E1 Zelle16"
+  it: "B03E1 Cella16"
+b03e2_dod_erreicht:
+  de: "B03E2 DOD erreicht"
+  it: "B03E2 DOD raggiunto"
+b03e2_entladen:
+  de: "B03E2 Entladen"
+  it: "B03E2 Scarica"
+b03e2_laden:
+  de: "B03E2 Laden"
+  it: "B03E2 Carica"
+b03e2_unterspannung:
+  de: "B03E2 Unterspannung"
+  it: "B03E2 Sottotensione"
+b03e2_zelle01:
+  de: "B03E2 Zelle01"
+  it: "B03E2 Cella01"
+b03e2_zelle02:
+  de: "B03E2 Zelle02"
+  it: "B03E2 Cella02"
+b03e2_zelle03:
+  de: "B03E2 Zelle03"
+  it: "B03E2 Cella03"
+b03e2_zelle04:
+  de: "B03E2 Zelle04"
+  it: "B03E2 Cella04"
+b03e2_zelle05:
+  de: "B03E2 Zelle05"
+  it: "B03E2 Cella05"
+b03e2_zelle06:
+  de: "B03E2 Zelle06"
+  it: "B03E2 Cella06"
+b03e2_zelle07:
+  de: "B03E2 Zelle07"
+  it: "B03E2 Cella07"
+b03e2_zelle08:
+  de: "B03E2 Zelle08"
+  it: "B03E2 Cella08"
+b03e2_zelle09:
+  de: "B03E2 Zelle09"
+  it: "B03E2 Cella09"
+b03e2_zelle10:
+  de: "B03E2 Zelle10"
+  it: "B03E2 Cella10"
+b03e2_zelle11:
+  de: "B03E2 Zelle11"
+  it: "B03E2 Cella11"
+b03e2_zelle12:
+  de: "B03E2 Zelle12"
+  it: "B03E2 Cella12"
+b03e2_zelle13:
+  de: "B03E2 Zelle13"
+  it: "B03E2 Cella13"
+b03e2_zelle14:
+  de: "B03E2 Zelle14"
+  it: "B03E2 Cella14"
+b03e2_zelle15:
+  de: "B03E2 Zelle15"
+  it: "B03E2 Cella15"
+b03e2_zelle16:
+  de: "B03E2 Zelle16"
+  it: "B03E2 Cella16"
+b04e1_dod_erreicht:
+  de: "B04E1 DOD erreicht"
+  it: "B04E1 DOD raggiunto"
+b04e1_entladen:
+  de: "B04E1 Entladen"
+  it: "B04E1 Scarica"
+b04e1_laden:
+  de: "B04E1 Laden"
+  it: "B04E1 Carica"
+b04e1_unterspannung:
+  de: "B04E1 Unterspannung"
+  it: "B04E1 Sottotensione"
+b04e1_zelle01:
+  de: "B04E1 Zelle01"
+  it: "B04E1 Cella01"
+b04e1_zelle02:
+  de: "B04E1 Zelle02"
+  it: "B04E1 Cella02"
+b04e1_zelle03:
+  de: "B04E1 Zelle03"
+  it: "B04E1 Cella03"
+b04e1_zelle04:
+  de: "B04E1 Zelle04"
+  it: "B04E1 Cella04"
+b04e1_zelle05:
+  de: "B04E1 Zelle05"
+  it: "B04E1 Cella05"
+b04e1_zelle06:
+  de: "B04E1 Zelle06"
+  it: "B04E1 Cella06"
+b04e1_zelle07:
+  de: "B04E1 Zelle07"
+  it: "B04E1 Cella07"
+b04e1_zelle08:
+  de: "B04E1 Zelle08"
+  it: "B04E1 Cella08"
+b04e1_zelle09:
+  de: "B04E1 Zelle09"
+  it: "B04E1 Cella09"
+b04e1_zelle10:
+  de: "B04E1 Zelle10"
+  it: "B04E1 Cella10"
+b04e1_zelle11:
+  de: "B04E1 Zelle11"
+  it: "B04E1 Cella11"
+b04e1_zelle12:
+  de: "B04E1 Zelle12"
+  it: "B04E1 Cella12"
+b04e1_zelle13:
+  de: "B04E1 Zelle13"
+  it: "B04E1 Cella13"
+b04e1_zelle14:
+  de: "B04E1 Zelle14"
+  it: "B04E1 Cella14"
+b04e1_zelle15:
+  de: "B04E1 Zelle15"
+  it: "B04E1 Cella15"
+b04e1_zelle16:
+  de: "B04E1 Zelle16"
+  it: "B04E1 Cella16"
+b04e2_dod_erreicht:
+  de: "B04E2 DOD erreicht"
+  it: "B04E2 DOD raggiunto"
+b04e2_entladen:
+  de: "B04E2 Entladen"
+  it: "B04E2 Scarica"
+b04e2_laden:
+  de: "B04E2 Laden"
+  it: "B04E2 Carica"
+b04e2_unterspannung:
+  de: "B04E2 Unterspannung"
+  it: "B04E2 Sottotensione"
+b04e2_zelle01:
+  de: "B04E2 Zelle01"
+  it: "B04E2 Cella01"
+b04e2_zelle02:
+  de: "B04E2 Zelle02"
+  it: "B04E2 Cella02"
+b04e2_zelle03:
+  de: "B04E2 Zelle03"
+  it: "B04E2 Cella03"
+b04e2_zelle04:
+  de: "B04E2 Zelle04"
+  it: "B04E2 Cella04"
+b04e2_zelle05:
+  de: "B04E2 Zelle05"
+  it: "B04E2 Cella05"
+b04e2_zelle06:
+  de: "B04E2 Zelle06"
+  it: "B04E2 Cella06"
+b04e2_zelle07:
+  de: "B04E2 Zelle07"
+  it: "B04E2 Cella07"
+b04e2_zelle08:
+  de: "B04E2 Zelle08"
+  it: "B04E2 Cella08"
+b04e2_zelle09:
+  de: "B04E2 Zelle09"
+  it: "B04E2 Cella09"
+b04e2_zelle10:
+  de: "B04E2 Zelle10"
+  it: "B04E2 Cella10"
+b04e2_zelle11:
+  de: "B04E2 Zelle11"
+  it: "B04E2 Cella11"
+b04e2_zelle12:
+  de: "B04E2 Zelle12"
+  it: "B04E2 Cella12"
+b04e2_zelle13:
+  de: "B04E2 Zelle13"
+  it: "B04E2 Cella13"
+b04e2_zelle14:
+  de: "B04E2 Zelle14"
+  it: "B04E2 Cella14"
+b04e2_zelle15:
+  de: "B04E2 Zelle15"
+  it: "B04E2 Cella15"
+b04e2_zelle16:
+  de: "B04E2 Zelle16"
+  it: "B04E2 Cella16"
+b05e1_dod_erreicht:
+  de: "B05E1 DOD erreicht"
+  it: "B05E1 DOD raggiunto"
+b05e1_entladen:
+  de: "B05E1 Entladen"
+  it: "B05E1 Scarica"
+b05e1_laden:
+  de: "B05E1 Laden"
+  it: "B05E1 Carica"
+b05e1_unterspannung:
+  de: "B05E1 Unterspannung"
+  it: "B05E1 Sottotensione"
+b05e1_zelle01:
+  de: "B05E1 Zelle01"
+  it: "B05E1 Cella01"
+b05e1_zelle02:
+  de: "B05E1 Zelle02"
+  it: "B05E1 Cella02"
+b05e1_zelle03:
+  de: "B05E1 Zelle03"
+  it: "B05E1 Cella03"
+b05e1_zelle04:
+  de: "B05E1 Zelle04"
+  it: "B05E1 Cella04"
+b05e1_zelle05:
+  de: "B05E1 Zelle05"
+  it: "B05E1 Cella05"
+b05e1_zelle06:
+  de: "B05E1 Zelle06"
+  it: "B05E1 Cella06"
+b05e1_zelle07:
+  de: "B05E1 Zelle07"
+  it: "B05E1 Cella07"
+b05e1_zelle08:
+  de: "B05E1 Zelle08"
+  it: "B05E1 Cella08"
+b05e1_zelle09:
+  de: "B05E1 Zelle09"
+  it: "B05E1 Cella09"
+b05e1_zelle10:
+  de: "B05E1 Zelle10"
+  it: "B05E1 Cella10"
+b05e1_zelle11:
+  de: "B05E1 Zelle11"
+  it: "B05E1 Cella11"
+b05e1_zelle12:
+  de: "B05E1 Zelle12"
+  it: "B05E1 Cella12"
+b05e1_zelle13:
+  de: "B05E1 Zelle13"
+  it: "B05E1 Cella13"
+b05e1_zelle14:
+  de: "B05E1 Zelle14"
+  it: "B05E1 Cella14"
+b05e1_zelle15:
+  de: "B05E1 Zelle15"
+  it: "B05E1 Cella15"
+b05e1_zelle16:
+  de: "B05E1 Zelle16"
+  it: "B05E1 Cella16"
+b05e2_dod_erreicht:
+  de: "B05E2 DOD erreicht"
+  it: "B05E2 DOD raggiunto"
+b05e2_entladen:
+  de: "B05E2 Entladen"
+  it: "B05E2 Scarica"
+b05e2_laden:
+  de: "B05E2 Laden"
+  it: "B05E2 Carica"
+b05e2_unterspannung:
+  de: "B05E2 Unterspannung"
+  it: "B05E2 Sottotensione"
+b05e2_zelle01:
+  de: "B05E2 Zelle01"
+  it: "B05E2 Cella01"
+b05e2_zelle02:
+  de: "B05E2 Zelle02"
+  it: "B05E2 Cella02"
+b05e2_zelle03:
+  de: "B05E2 Zelle03"
+  it: "B05E2 Cella03"
+b05e2_zelle04:
+  de: "B05E2 Zelle04"
+  it: "B05E2 Cella04"
+b05e2_zelle05:
+  de: "B05E2 Zelle05"
+  it: "B05E2 Cella05"
+b05e2_zelle06:
+  de: "B05E2 Zelle06"
+  it: "B05E2 Cella06"
+b05e2_zelle07:
+  de: "B05E2 Zelle07"
+  it: "B05E2 Cella07"
+b05e2_zelle08:
+  de: "B05E2 Zelle08"
+  it: "B05E2 Cella08"
+b05e2_zelle09:
+  de: "B05E2 Zelle09"
+  it: "B05E2 Cella09"
+b05e2_zelle10:
+  de: "B05E2 Zelle10"
+  it: "B05E2 Cella10"
+b05e2_zelle11:
+  de: "B05E2 Zelle11"
+  it: "B05E2 Cella11"
+b05e2_zelle12:
+  de: "B05E2 Zelle12"
+  it: "B05E2 Cella12"
+b05e2_zelle13:
+  de: "B05E2 Zelle13"
+  it: "B05E2 Cella13"
+b05e2_zelle14:
+  de: "B05E2 Zelle14"
+  it: "B05E2 Cella14"
+b05e2_zelle15:
+  de: "B05E2 Zelle15"
+  it: "B05E2 Cella15"
+b05e2_zelle16:
+  de: "B05E2 Zelle16"
+  it: "B05E2 Cella16"
+b06e1_dod_erreicht:
+  de: "B06E1 DOD erreicht"
+  it: "B06E1 DOD raggiunto"
+b06e1_entladen:
+  de: "B06E1 Entladen"
+  it: "B06E1 Scarica"
+b06e1_laden:
+  de: "B06E1 Laden"
+  it: "B06E1 Carica"
+b06e1_unterspannung:
+  de: "B06E1 Unterspannung"
+  it: "B06E1 Sottotensione"
+b06e1_zelle01:
+  de: "B06E1 Zelle01"
+  it: "B06E1 Cella01"
+b06e1_zelle02:
+  de: "B06E1 Zelle02"
+  it: "B06E1 Cella02"
+b06e1_zelle03:
+  de: "B06E1 Zelle03"
+  it: "B06E1 Cella03"
+b06e1_zelle04:
+  de: "B06E1 Zelle04"
+  it: "B06E1 Cella04"
+b06e1_zelle05:
+  de: "B06E1 Zelle05"
+  it: "B06E1 Cella05"
+b06e1_zelle06:
+  de: "B06E1 Zelle06"
+  it: "B06E1 Cella06"
+b06e1_zelle07:
+  de: "B06E1 Zelle07"
+  it: "B06E1 Cella07"
+b06e1_zelle08:
+  de: "B06E1 Zelle08"
+  it: "B06E1 Cella08"
+b06e1_zelle09:
+  de: "B06E1 Zelle09"
+  it: "B06E1 Cella09"
+b06e1_zelle10:
+  de: "B06E1 Zelle10"
+  it: "B06E1 Cella10"
+b06e1_zelle11:
+  de: "B06E1 Zelle11"
+  it: "B06E1 Cella11"
+b06e1_zelle12:
+  de: "B06E1 Zelle12"
+  it: "B06E1 Cella12"
+b06e1_zelle13:
+  de: "B06E1 Zelle13"
+  it: "B06E1 Cella13"
+b06e1_zelle14:
+  de: "B06E1 Zelle14"
+  it: "B06E1 Cella14"
+b06e1_zelle15:
+  de: "B06E1 Zelle15"
+  it: "B06E1 Cella15"
+b06e1_zelle16:
+  de: "B06E1 Zelle16"
+  it: "B06E1 Cella16"
+b06e2_dod_erreicht:
+  de: "B06E2 DOD erreicht"
+  it: "B06E2 DOD raggiunto"
+b06e2_entladen:
+  de: "B06E2 Entladen"
+  it: "B06E2 Scarica"
+b06e2_laden:
+  de: "B06E2 Laden"
+  it: "B06E2 Carica"
+b06e2_unterspannung:
+  de: "B06E2 Unterspannung"
+  it: "B06E2 Sottotensione"
+b06e2_zelle01:
+  de: "B06E2 Zelle01"
+  it: "B06E2 Cella01"
+b06e2_zelle02:
+  de: "B06E2 Zelle02"
+  it: "B06E2 Cella02"
+b06e2_zelle03:
+  de: "B06E2 Zelle03"
+  it: "B06E2 Cella03"
+b06e2_zelle04:
+  de: "B06E2 Zelle04"
+  it: "B06E2 Cella04"
+b06e2_zelle05:
+  de: "B06E2 Zelle05"
+  it: "B06E2 Cella05"
+b06e2_zelle06:
+  de: "B06E2 Zelle06"
+  it: "B06E2 Cella06"
+b06e2_zelle07:
+  de: "B06E2 Zelle07"
+  it: "B06E2 Cella07"
+b06e2_zelle08:
+  de: "B06E2 Zelle08"
+  it: "B06E2 Cella08"
+b06e2_zelle09:
+  de: "B06E2 Zelle09"
+  it: "B06E2 Cella09"
+b06e2_zelle10:
+  de: "B06E2 Zelle10"
+  it: "B06E2 Cella10"
+b06e2_zelle11:
+  de: "B06E2 Zelle11"
+  it: "B06E2 Cella11"
+b06e2_zelle12:
+  de: "B06E2 Zelle12"
+  it: "B06E2 Cella12"
+b06e2_zelle13:
+  de: "B06E2 Zelle13"
+  it: "B06E2 Cella13"
+b06e2_zelle14:
+  de: "B06E2 Zelle14"
+  it: "B06E2 Cella14"
+b06e2_zelle15:
+  de: "B06E2 Zelle15"
+  it: "B06E2 Cella15"
+b06e2_zelle16:
+  de: "B06E2 Zelle16"
+  it: "B06E2 Cella16"
+b07e1_dod_erreicht:
+  de: "B07E1 DOD erreicht"
+  it: "B07E1 DOD raggiunto"
+b07e1_entladen:
+  de: "B07E1 Entladen"
+  it: "B07E1 Scarica"
+b07e1_laden:
+  de: "B07E1 Laden"
+  it: "B07E1 Carica"
+b07e1_unterspannung:
+  de: "B07E1 Unterspannung"
+  it: "B07E1 Sottotensione"
+b07e1_zelle01:
+  de: "B07E1 Zelle01"
+  it: "B07E1 Cella01"
+b07e1_zelle02:
+  de: "B07E1 Zelle02"
+  it: "B07E1 Cella02"
+b07e1_zelle03:
+  de: "B07E1 Zelle03"
+  it: "B07E1 Cella03"
+b07e1_zelle04:
+  de: "B07E1 Zelle04"
+  it: "B07E1 Cella04"
+b07e1_zelle05:
+  de: "B07E1 Zelle05"
+  it: "B07E1 Cella05"
+b07e1_zelle06:
+  de: "B07E1 Zelle06"
+  it: "B07E1 Cella06"
+b07e1_zelle07:
+  de: "B07E1 Zelle07"
+  it: "B07E1 Cella07"
+b07e1_zelle08:
+  de: "B07E1 Zelle08"
+  it: "B07E1 Cella08"
+b07e1_zelle09:
+  de: "B07E1 Zelle09"
+  it: "B07E1 Cella09"
+b07e1_zelle10:
+  de: "B07E1 Zelle10"
+  it: "B07E1 Cella10"
+b07e1_zelle11:
+  de: "B07E1 Zelle11"
+  it: "B07E1 Cella11"
+b07e1_zelle12:
+  de: "B07E1 Zelle12"
+  it: "B07E1 Cella12"
+b07e1_zelle13:
+  de: "B07E1 Zelle13"
+  it: "B07E1 Cella13"
+b07e1_zelle14:
+  de: "B07E1 Zelle14"
+  it: "B07E1 Cella14"
+b07e1_zelle15:
+  de: "B07E1 Zelle15"
+  it: "B07E1 Cella15"
+b07e1_zelle16:
+  de: "B07E1 Zelle16"
+  it: "B07E1 Cella16"
+b07e2_dod_erreicht:
+  de: "B07E2 DOD erreicht"
+  it: "B07E2 DOD raggiunto"
+b07e2_entladen:
+  de: "B07E2 Entladen"
+  it: "B07E2 Scarica"
+b07e2_laden:
+  de: "B07E2 Laden"
+  it: "B07E2 Carica"
+b07e2_unterspannung:
+  de: "B07E2 Unterspannung"
+  it: "B07E2 Sottotensione"
+b07e2_zelle01:
+  de: "B07E2 Zelle01"
+  it: "B07E2 Cella01"
+b07e2_zelle02:
+  de: "B07E2 Zelle02"
+  it: "B07E2 Cella02"
+b07e2_zelle03:
+  de: "B07E2 Zelle03"
+  it: "B07E2 Cella03"
+b07e2_zelle04:
+  de: "B07E2 Zelle04"
+  it: "B07E2 Cella04"
+b07e2_zelle05:
+  de: "B07E2 Zelle05"
+  it: "B07E2 Cella05"
+b07e2_zelle06:
+  de: "B07E2 Zelle06"
+  it: "B07E2 Cella06"
+b07e2_zelle07:
+  de: "B07E2 Zelle07"
+  it: "B07E2 Cella07"
+b07e2_zelle08:
+  de: "B07E2 Zelle08"
+  it: "B07E2 Cella08"
+b07e2_zelle09:
+  de: "B07E2 Zelle09"
+  it: "B07E2 Cella09"
+b07e2_zelle10:
+  de: "B07E2 Zelle10"
+  it: "B07E2 Cella10"
+b07e2_zelle11:
+  de: "B07E2 Zelle11"
+  it: "B07E2 Cella11"
+b07e2_zelle12:
+  de: "B07E2 Zelle12"
+  it: "B07E2 Cella12"
+b07e2_zelle13:
+  de: "B07E2 Zelle13"
+  it: "B07E2 Cella13"
+b07e2_zelle14:
+  de: "B07E2 Zelle14"
+  it: "B07E2 Cella14"
+b07e2_zelle15:
+  de: "B07E2 Zelle15"
+  it: "B07E2 Cella15"
+b07e2_zelle16:
+  de: "B07E2 Zelle16"
+  it: "B07E2 Cella16"
+b08e1_dod_erreicht:
+  de: "B08E1 DOD erreicht"
+  it: "B08E1 DOD raggiunto"
+b08e1_entladen:
+  de: "B08E1 Entladen"
+  it: "B08E1 Scarica"
+b08e1_laden:
+  de: "B08E1 Laden"
+  it: "B08E1 Carica"
+b08e1_unterspannung:
+  de: "B08E1 Unterspannung"
+  it: "B08E1 Sottotensione"
+b08e1_zelle01:
+  de: "B08E1 Zelle01"
+  it: "B08E1 Cella01"
+b08e1_zelle02:
+  de: "B08E1 Zelle02"
+  it: "B08E1 Cella02"
+b08e1_zelle03:
+  de: "B08E1 Zelle03"
+  it: "B08E1 Cella03"
+b08e1_zelle04:
+  de: "B08E1 Zelle04"
+  it: "B08E1 Cella04"
+b08e1_zelle05:
+  de: "B08E1 Zelle05"
+  it: "B08E1 Cella05"
+b08e1_zelle06:
+  de: "B08E1 Zelle06"
+  it: "B08E1 Cella06"
+b08e1_zelle07:
+  de: "B08E1 Zelle07"
+  it: "B08E1 Cella07"
+b08e1_zelle08:
+  de: "B08E1 Zelle08"
+  it: "B08E1 Cella08"
+b08e1_zelle09:
+  de: "B08E1 Zelle09"
+  it: "B08E1 Cella09"
+b08e1_zelle10:
+  de: "B08E1 Zelle10"
+  it: "B08E1 Cella10"
+b08e1_zelle11:
+  de: "B08E1 Zelle11"
+  it: "B08E1 Cella11"
+b08e1_zelle12:
+  de: "B08E1 Zelle12"
+  it: "B08E1 Cella12"
+b08e1_zelle13:
+  de: "B08E1 Zelle13"
+  it: "B08E1 Cella13"
+b08e1_zelle14:
+  de: "B08E1 Zelle14"
+  it: "B08E1 Cella14"
+b08e1_zelle15:
+  de: "B08E1 Zelle15"
+  it: "B08E1 Cella15"
+b08e1_zelle16:
+  de: "B08E1 Zelle16"
+  it: "B08E1 Cella16"
+b08e2_dod_erreicht:
+  de: "B08E2 DOD erreicht"
+  it: "B08E2 DOD raggiunto"
+b08e2_entladen:
+  de: "B08E2 Entladen"
+  it: "B08E2 Scarica"
+b08e2_laden:
+  de: "B08E2 Laden"
+  it: "B08E2 Carica"
+b08e2_unterspannung:
+  de: "B08E2 Unterspannung"
+  it: "B08E2 Sottotensione"
+b08e2_zelle01:
+  de: "B08E2 Zelle01"
+  it: "B08E2 Cella01"
+b08e2_zelle02:
+  de: "B08E2 Zelle02"
+  it: "B08E2 Cella02"
+b08e2_zelle03:
+  de: "B08E2 Zelle03"
+  it: "B08E2 Cella03"
+b08e2_zelle04:
+  de: "B08E2 Zelle04"
+  it: "B08E2 Cella04"
+b08e2_zelle05:
+  de: "B08E2 Zelle05"
+  it: "B08E2 Cella05"
+b08e2_zelle06:
+  de: "B08E2 Zelle06"
+  it: "B08E2 Cella06"
+b08e2_zelle07:
+  de: "B08E2 Zelle07"
+  it: "B08E2 Cella07"
+b08e2_zelle08:
+  de: "B08E2 Zelle08"
+  it: "B08E2 Cella08"
+b08e2_zelle09:
+  de: "B08E2 Zelle09"
+  it: "B08E2 Cella09"
+b08e2_zelle10:
+  de: "B08E2 Zelle10"
+  it: "B08E2 Cella10"
+b08e2_zelle11:
+  de: "B08E2 Zelle11"
+  it: "B08E2 Cella11"
+b08e2_zelle12:
+  de: "B08E2 Zelle12"
+  it: "B08E2 Cella12"
+b08e2_zelle13:
+  de: "B08E2 Zelle13"
+  it: "B08E2 Cella13"
+b08e2_zelle14:
+  de: "B08E2 Zelle14"
+  it: "B08E2 Cella14"
+b08e2_zelle15:
+  de: "B08E2 Zelle15"
+  it: "B08E2 Cella15"
+b08e2_zelle16:
+  de: "B08E2 Zelle16"
+  it: "B08E2 Cella16"
+b09e1_dod_erreicht:
+  de: "B09E1 DOD erreicht"
+  it: "B09E1 DOD raggiunto"
+b09e1_entladen:
+  de: "B09E1 Entladen"
+  it: "B09E1 Scarica"
+b09e1_laden:
+  de: "B09E1 Laden"
+  it: "B09E1 Carica"
+b09e1_unterspannung:
+  de: "B09E1 Unterspannung"
+  it: "B09E1 Sottotensione"
+b09e1_zelle01:
+  de: "B09E1 Zelle01"
+  it: "B09E1 Cella01"
+b09e1_zelle02:
+  de: "B09E1 Zelle02"
+  it: "B09E1 Cella02"
+b09e1_zelle03:
+  de: "B09E1 Zelle03"
+  it: "B09E1 Cella03"
+b09e1_zelle04:
+  de: "B09E1 Zelle04"
+  it: "B09E1 Cella04"
+b09e1_zelle05:
+  de: "B09E1 Zelle05"
+  it: "B09E1 Cella05"
+b09e1_zelle06:
+  de: "B09E1 Zelle06"
+  it: "B09E1 Cella06"
+b09e1_zelle07:
+  de: "B09E1 Zelle07"
+  it: "B09E1 Cella07"
+b09e1_zelle08:
+  de: "B09E1 Zelle08"
+  it: "B09E1 Cella08"
+b09e1_zelle09:
+  de: "B09E1 Zelle09"
+  it: "B09E1 Cella09"
+b09e1_zelle10:
+  de: "B09E1 Zelle10"
+  it: "B09E1 Cella10"
+b09e1_zelle11:
+  de: "B09E1 Zelle11"
+  it: "B09E1 Cella11"
+b09e1_zelle12:
+  de: "B09E1 Zelle12"
+  it: "B09E1 Cella12"
+b09e1_zelle13:
+  de: "B09E1 Zelle13"
+  it: "B09E1 Cella13"
+b09e1_zelle14:
+  de: "B09E1 Zelle14"
+  it: "B09E1 Cella14"
+b09e1_zelle15:
+  de: "B09E1 Zelle15"
+  it: "B09E1 Cella15"
+b09e1_zelle16:
+  de: "B09E1 Zelle16"
+  it: "B09E1 Cella16"
+b09e2_dod_erreicht:
+  de: "B09E2 DOD erreicht"
+  it: "B09E2 DOD raggiunto"
+b09e2_entladen:
+  de: "B09E2 Entladen"
+  it: "B09E2 Scarica"
+b09e2_laden:
+  de: "B09E2 Laden"
+  it: "B09E2 Carica"
+b09e2_unterspannung:
+  de: "B09E2 Unterspannung"
+  it: "B09E2 Sottotensione"
+b09e2_zelle01:
+  de: "B09E2 Zelle01"
+  it: "B09E2 Cella01"
+b09e2_zelle02:
+  de: "B09E2 Zelle02"
+  it: "B09E2 Cella02"
+b09e2_zelle03:
+  de: "B09E2 Zelle03"
+  it: "B09E2 Cella03"
+b09e2_zelle04:
+  de: "B09E2 Zelle04"
+  it: "B09E2 Cella04"
+b09e2_zelle05:
+  de: "B09E2 Zelle05"
+  it: "B09E2 Cella05"
+b09e2_zelle06:
+  de: "B09E2 Zelle06"
+  it: "B09E2 Cella06"
+b09e2_zelle07:
+  de: "B09E2 Zelle07"
+  it: "B09E2 Cella07"
+b09e2_zelle08:
+  de: "B09E2 Zelle08"
+  it: "B09E2 Cella08"
+b09e2_zelle09:
+  de: "B09E2 Zelle09"
+  it: "B09E2 Cella09"
+b09e2_zelle10:
+  de: "B09E2 Zelle10"
+  it: "B09E2 Cella10"
+b09e2_zelle11:
+  de: "B09E2 Zelle11"
+  it: "B09E2 Cella11"
+b09e2_zelle12:
+  de: "B09E2 Zelle12"
+  it: "B09E2 Cella12"
+b09e2_zelle13:
+  de: "B09E2 Zelle13"
+  it: "B09E2 Cella13"
+b09e2_zelle14:
+  de: "B09E2 Zelle14"
+  it: "B09E2 Cella14"
+b09e2_zelle15:
+  de: "B09E2 Zelle15"
+  it: "B09E2 Cella15"
+b09e2_zelle16:
+  de: "B09E2 Zelle16"
+  it: "B09E2 Cella16"
+timer1_aktiv:
+  de: "Timer1 aktiv"
+  it: "Timer1 attivo"
+timer1_ausgabeleistung:
+  de: "Timer1 Ausgabeleistung"
+  it: "Timer1 Potenza di uscita"
+timer1_beginn:
+  de: "Timer1 Beginn"
+  it: "Timer1 Inizio"
+timer1_ende:
+  de: "Timer1 Ende"
+  it: "Timer1 Fine"
+timer2_aktiv:
+  de: "Timer2 aktiv"
+  it: "Timer2 attivo"
+timer2_ausgabeleistung:
+  de: "Timer2 Ausgabeleistung"
+  it: "Timer2 Potenza di uscita"
+timer2_beginn:
+  de: "Timer2 Beginn"
+  it: "Timer2 Inizio"
+timer2_ende:
+  de: "Timer2 Ende"
+  it: "Timer2 Fine"
+timer3_aktiv:
+  de: "Timer3 aktiv"
+  it: "Timer3 attivo"
+timer3_ausgabeleistung:
+  de: "Timer3 Ausgabeleistung"
+  it: "Timer3 Potenza di uscita"
+timer3_beginn:
+  de: "Timer3 Beginn"
+  it: "Timer3 Inizio"
+timer3_ende:
+  de: "Timer3 Ende"
+  it: "Timer3 Fine"
+timer4_aktiv:
+  de: "Timer4 aktiv"
+  it: "Timer4 attivo"
+timer4_ausgabeleistung:
+  de: "Timer4 Ausgabeleistung"
+  it: "Timer4 Potenza di uscita"
+timer4_beginn:
+  de: "Timer4 Beginn"
+  it: "Timer4 Inizio"
+timer4_ende:
+  de: "Timer4 Ende"
+  it: "Timer4 Fine"
+timer5_aktiv:
+  de: "Timer5 aktiv"
+  it: "Timer5 attivo"
+timer5_ausgabeleistung:
+  de: "Timer5 Ausgabeleistung"
+  it: "Timer5 Potenza di uscita"
+timer5_beginn:
+  de: "Timer5 Beginn"
+  it: "Timer5 Inizio"
+timer5_ende:
+  de: "Timer5 Ende"
+  it: "Timer5 Fine"
+b2500_02:
+  de: "B2500_02"
+  it: "B2500_02"
+

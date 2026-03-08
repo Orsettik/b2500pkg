@@ -1,0 +1,16 @@
+views:
+  - title: "Manutenzione"
+    icon: mdi:wrench
+    sections:
+      - type: grid
+        cards:
+          - type: entities
+            title: "🔧 B2500 Manutenzione"
+            entities:
+              - type: button
+                name: "Aggiorna traduzioni"
+                icon: mdi:translate
+                tap_action:
+                  action: perform-action
+                  perform_action: pyscript.translate_martin
+                  data: {}
